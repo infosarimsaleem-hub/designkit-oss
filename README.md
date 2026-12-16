@@ -6,7 +6,7 @@ A free, privacy-first toolkit for graphic designers and print professionals. Pla
 
 **Version:** 1.0.0 · **License:** MIT
 
-Intended deployment: https://saim-saleem.github.io/designkit-oss/ (available after the repository owner enables GitHub Pages).
+[**Open DesignKit OSS**](https://infosarimsaleem-hub.github.io/designkit-oss/)
 
 ## Four tools
 
@@ -25,11 +25,11 @@ For local development or browser integration tests, run from this folder:
 python3 -m http.server 8000
 ```
 
-Open http://localhost:8000 . No package install is needed.
+Open `http://localhost:8000` . No package install is needed.
 
 ## Publish on GitHub Pages
 
-Follow [GITHUB-PAGES.md](GITHUB-PAGES.md) for the exact upload steps for **Saim-Saleem/designkit-oss**. Upload the extracted contents with `index.html` at the repository root. Do not upload the ZIP itself as the website.
+Follow [GITHUB-PAGES.md](GITHUB-PAGES.md) for the exact upload steps for **infosarimsaleem-hub/designkit-oss**. Upload the extracted contents with `index.html` at the repository root. Do not upload the ZIP itself as the website.
 
 ## Files
 
@@ -45,10 +45,6 @@ LICENSE             MIT license
 CONTRIBUTING.md     Contribution guidelines
 TEST-REPORT.md      Verification and known limits
 .nojekyll           Optional GitHub Pages static-site marker
- tests/
-   core.test.cjs     Dependency-free Node tests
-   browser.html      Browser integration test runner
-   browser.js        Generated-image and UI tests
 ```
 
 ## Privacy and limits
@@ -61,20 +57,12 @@ Print: bleed is added twice to each trim dimension, once per edge. PPI refers to
 
 Dark/light mode follows the system until a theme is selected, then remembers the choice where browser storage is available. Keyboard users can navigate the tool tabs with Left/Right, Home/End, then Tab into fields.
 
-## Tests
+## Verification
 
-With Node.js installed:
-
-```sh
-node --test tests/core.test.cjs
-```
-
-With the local HTTP server running, open http://localhost:8000/tests/browser.html . This generates its own transparent test image and reports checks for all four tools, export types, pixel dimensions, alpha, invalid data, mobile overflow, keyboard tabs and theme switching. Tests are optional for deployment and need no third-party libraries.
-
-See [TEST-REPORT.md](TEST-REPORT.md) for results and scope. This release was tested in the available in-app browser, not across every desktop/mobile browser.
+See [TEST-REPORT.md](TEST-REPORT.md) for the original release checks. The optional test scripts are not included in this repository.
 
 ## Contribute
 
 Bug reports and improvements are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md). This initial release does not claim existing users, adoption, or any external program eligibility.
 
-Copyright (c) 2026 Saim-Saleem. Released under the [MIT License](LICENSE).
+Copyright (c) 2026 infosarimsaleem-hub. Released under the [MIT License](LICENSE).

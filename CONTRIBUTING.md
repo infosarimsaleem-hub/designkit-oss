@@ -4,7 +4,7 @@ Thanks for helping make everyday design work easier.
 
 ## Report a problem
 
-Open an issue at https://github.com/Saim-Saleem/designkit-oss/issues . Include:
+Open an issue at https://github.com/infosarimsaleem-hub/designkit-oss/issues . Include:
 
 - Tool name, browser and operating system.
 - Exact steps and sample input values.
@@ -14,7 +14,7 @@ Open an issue at https://github.com/Saim-Saleem/designkit-oss/issues . Include:
 ## Make a change
 
 1. Fork the repository and create a descriptive branch.
-2. Serve the folder with `python3 -m http.server 8000` and open http://localhost:8000 .
+2. Serve the folder with `python3 -m http.server 8000` and open `http://localhost:8000` .
 3. Keep the change focused. Preserve the buildless HTML/CSS/JavaScript approach and local-only image processing.
 4. Keep calculations in `core.js` and interface behavior in `script.js`. Use descriptive names and comments for non-obvious math or browser constraints.
 5. Add meaningful regression tests for behavior changes. Run `node --test tests/core.test.cjs` and open `/tests/browser.html` on the local server.
